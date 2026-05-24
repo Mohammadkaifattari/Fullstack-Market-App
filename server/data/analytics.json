@@ -1,0 +1,34 @@
+{
+  "overview": {
+    "revenue": 125000,
+    "activeCampaigns": 12,
+    "conversionRate": 3.4,
+    "traffic": 450000,
+    "revenueGrowth": 14.5,
+    "trafficGrowth": 8.2
+  },
+  "traffic": [
+    { "name": "Jan", "visitors": 30000 },
+    { "name": "Feb", "visitors": 35000 },
+    { "name": "Mar", "visitors": 40000 },
+    { "name": "Apr", "visitors": 48000 },
+    { "name": "May", "visitors": 55000 },
+    { "name": "Jun", "visitors": 62000 }
+  ],
+  "revenue": [
+    { "name": "Jan", "amount": 10000 },
+    { "name": "Feb", "amount": 12000 },
+    { "name": "Mar", "amount": 18000 },
+    { "name": "Apr", "amount": 22000 },
+    { "name": "May", "amount": 28000 },
+    { "name": "Jun", "amount": 35000 }
+  ],
+  "ctr": [
+    { "name": "Jan", "rate": 2.1 },
+    { "name": "Feb", "rate": 2.3 },
+    { "name": "Mar", "rate": 2.8 },
+    { "name": "Apr", "rate": 3.0 },
+    { "name": "May", "rate": 3.5 },
+    { "name": "Jun", "rate": 4.1 }
+  ]
+}

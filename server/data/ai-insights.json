@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ai1",
+    "type": "optimization",
+    "title": "Campaign Optimization",
+    "description": "Increase budget for 'Summer Sale 2026' as it has a high conversion rate compared to others.",
+    "impact": "high"
+  },
+  {
+    "id": "ai2",
+    "type": "audience",
+    "title": "Audience Suggestion",
+    "description": "Target more users in the 25-34 age demographic for the 'New Product Launch'.",
+    "impact": "medium"
+  },
+  {
+    "id": "ai3",
+    "type": "timing",
+    "title": "Best Posting Time",
+    "description": "Schedule social posts between 10 AM and 12 PM EST for maximum engagement.",
+    "impact": "high"
+  },
+  {
+    "id": "ai4",
+    "type": "seo",
+    "title": "SEO Recommendation",
+    "description": "Add meta descriptions to 5 recently created blog posts to improve click-through rates.",
+    "impact": "low"
+  }
+]
