@@ -21,6 +21,9 @@
     "tailwind-merge": "^3.6.0",
     "zustand": "^5.0.13"
   },
+  "overrides": {
+    "es-toolkit": "1.39.3"
+  },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
