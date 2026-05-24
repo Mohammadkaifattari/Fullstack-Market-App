@@ -1,9 +1,16 @@
 [
   {
     "id": "u1",
-    "email": "demo@example.com",
-    "password": "password123",
-    "name": "Demo User",
+    "name": "Admin",
+    "email": "admin@kaifmart.com",
+    "password": "admin123",
     "role": "admin"
+  },
+  {
+    "id": "u2",
+    "name": "User",
+    "email": "user@kaifmart.com",
+    "password": "user123",
+    "role": "user"
   }
 ]

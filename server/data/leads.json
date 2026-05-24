@@ -1,38 +1,18 @@
 [
   {
     "id": "l1",
-    "name": "Sarah Jenkins",
-    "email": "sarah.j@example.com",
-    "company": "TechFlow Inc.",
-    "status": "Hot",
-    "source": "Organic Search",
-    "lastContact": "2026-05-20"
+    "name": "John Doe",
+    "email": "john@example.com",
+    "status": "new",
+    "source": "website",
+    "createdAt": "2026-05-20T10:30:00.000Z"
   },
   {
     "id": "l2",
-    "name": "Michael Chen",
-    "email": "m.chen@startup.io",
-    "company": "Startup.io",
-    "status": "Warm",
-    "source": "Social Media",
-    "lastContact": "2026-05-18"
-  },
-  {
-    "id": "l3",
-    "name": "Emma Watson",
-    "email": "emma@designco.com",
-    "company": "Design Co.",
-    "status": "Cold",
-    "source": "Referral",
-    "lastContact": "2026-05-10"
-  },
-  {
-    "id": "l4",
-    "name": "David Miller",
-    "email": "david.m@enterprise.net",
-    "company": "Enterprise Net",
-    "status": "Customer",
-    "source": "Direct",
-    "lastContact": "2026-05-21"
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "status": "contacted",
+    "source": "referral",
+    "createdAt": "2026-05-21T14:00:00.000Z"
   }
 ]

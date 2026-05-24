@@ -1,42 +1,18 @@
 [
   {
     "id": "c1",
-    "name": "Summer Sale 2026",
+    "name": "Summer Sale",
     "status": "active",
     "budget": 5000,
-    "spent": 2400,
-    "conversions": 150,
-    "startDate": "2026-05-01",
-    "endDate": "2026-06-30"
-  },
-  {
-    "id": "c2",
-    "name": "Retargeting Q2",
-    "status": "paused",
-    "budget": 2000,
-    "spent": 1800,
-    "conversions": 85,
-    "startDate": "2026-04-01",
-    "endDate": "2026-06-30"
-  },
-  {
-    "id": "c3",
-    "name": "New Product Launch",
-    "status": "draft",
-    "budget": 10000,
-    "spent": 0,
-    "conversions": 0,
-    "startDate": "2026-07-01",
+    "startDate": "2026-06-01",
     "endDate": "2026-08-31"
   },
   {
-    "id": "c4",
-    "name": "Black Friday Pre-sale",
-    "status": "active",
-    "budget": 15000,
-    "spent": 8500,
-    "conversions": 420,
-    "startDate": "2026-10-15",
-    "endDate": "2026-11-20"
+    "id": "c2",
+    "name": "New Year Promo",
+    "status": "draft",
+    "budget": 3000,
+    "startDate": "2026-12-01",
+    "endDate": "2027-01-15"
   }
 ]

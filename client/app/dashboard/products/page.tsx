@@ -37,9 +37,10 @@ export default function ProductsPage() {
     try {
       const skip = (page - 1) * limit;
 
+      const base = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000';
       const url = searchQuery.trim()
-        ? `https://dummyjson.com/products/search?q=${searchQuery}&limit=${limit}&skip=${skip}`
-        : `https://dummyjson.com/products?limit=${limit}&skip=${skip}`;
+        ? `${base}/api/products?q=${searchQuery}&limit=${limit}&skip=${skip}`
+        : `${base}/api/products?limit=${limit}&skip=${skip}`;
 
       const response = await axios.get(url);
 
@@ -75,7 +76,7 @@ export default function ProductsPage() {
         <div>
           <h1 className="text-3xl font-bold">Products Catalog</h1>
           <p className="text-muted-foreground">
-            Live products from DummyJSON
+            Browse our product catalog
           </p>
         </div>
 
